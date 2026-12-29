@@ -30,3 +30,8 @@ Then enable `ChatEraser` in the world module list.
 
 - The module targets Foundry VTT V12 and V13.
 - This initial version focuses on checkbox/range selection inside the chat sidebar UI.
+
+## License
+
+Original work by cyy1133 is available under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
+Third-party components retain their original licenses.
